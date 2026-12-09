@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="Modulo2.App/Modulo2.App.csproj" />
+  <Project Path="Modulo2.Core/Modulo2.Core.csproj" />
+  <Project Path="Modulo2.Simulador/Modulo2.Simulador.csproj" />
+  <Project Path="Modulo2.Testes/Modulo2.Testes.csproj" />
+</Solution>
